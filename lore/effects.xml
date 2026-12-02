@@ -63428,10 +63428,6 @@
 <stat name="MELEE_DAMAGE_PERCENTAGE" modifiers="268462770" constant="5.0"/>
 <stat name="PHYSICAL_MITIGATION" operator="SUBSTRACT" scaling="1879399683"/>
 </propertyModEffect>
-<vitalOverTimeEffect id="1879422238" name="Burning" appliedDescription="key:621045020:54354734" iconId="1091510157" duration="3.0" baseFlags="7099" stat="Health_MaxLevel" damageType="16">
-<initialChange progressionID="1879244293" modifiers="268437688"/>
-<overTimeChange progressionID="1879343138" modifiers="268437688"/>
-</vitalOverTimeEffect>
 <procEffect id="1879422257" name="DNT - Stinging Nettle" appliedDescription="key:621045039:54354734" iconId="1090552382" baseFlags="2184" skillTypes="36" cooldown="1.0">
 <effect id="1879422258" name="Like a Stinging Nettle" target="true"/>
 </procEffect>
@@ -64218,11 +64214,6 @@
 <genesis id="1879438611" name=".." appliedDescription="key:621058664:54354734" baseFlags="4127" summonDuration="30.0">
 <hotspot id="1879438613" name="Blazing Flames">
 <effect id="1879441354" name="Burning"/>
-</hotspot>
-</genesis>
-<genesis id="1879438612" name=".." appliedDescription="key:621058666:54354734" baseFlags="4127" summonDuration="15.0">
-<hotspot id="1879438614" name="Firey Explosion">
-<effect id="1879422238" name="Burning"/>
 </hotspot>
 </genesis>
 <procEffect id="1879438648" name="DNT - Hasten Powerful Techniques" appliedDescription="key:621058700:54354734" iconId="1090552382" baseFlags="2184" skillTypes="6" cooldown="2.0">
@@ -100457,6 +100448,9 @@
 <propertyModEffect id="1879537789" iconId="1090553792" baseFlags="6332">
 <stat name="CosmeticEntity_CosmeticPet_ForwardSource" operator="SET" descriptionOverride="-" value="1879537772L"/>
 </propertyModEffect>
+<propertyModEffect id="1879537790" iconId="1090553792" baseFlags="6332">
+<stat name="CosmeticEntity_CosmeticPet_ForwardSource" operator="SET" descriptionOverride="-" value="1879537776L"/>
+</propertyModEffect>
 <propertyModEffect id="1879537791" iconId="1090553792" baseFlags="6332">
 <stat name="CosmeticEntity_CosmeticPet_ForwardSource" operator="SET" descriptionOverride="-" value="1879537780L"/>
 </propertyModEffect>
@@ -101104,4 +101098,64 @@
 <genesis id="1879538884" name="DNT - Genesis" baseFlags="4124" summonDuration="290.0">
 <summoned id="1879538823" name="Frog[e]"/>
 </genesis>
+<propertyModEffect id="1879539693" iconId="1090553792" baseFlags="6332">
+<stat name="CosmeticEntity_CosmeticPet_ForwardSource" operator="SET" descriptionOverride="-" value="1879539694L"/>
+</propertyModEffect>
+<propertyModEffect id="1879539697" iconId="1090553792" baseFlags="6332">
+<stat name="CosmeticEntity_CosmeticPet_ForwardSource" operator="SET" descriptionOverride="-" value="1879539696L"/>
+</propertyModEffect>
+<propertyModEffect id="1879539698" iconId="1090553792" baseFlags="6332">
+<stat name="CosmeticEntity_CosmeticPet_ForwardSource" operator="SET" descriptionOverride="-" value="1879539695L"/>
+</propertyModEffect>
+<propertyModEffect id="1879539711" name="Mounted" iconId="1090519170" baseFlags="6316">
+<stat name="ForwardSource_Movement_MountSpeedMultiplier" descriptionOverride="key:621134376:106251889" modifiers="SET:268459053" constant="62.0"/>
+<stat name="Combat_CanEvade" operator="SET" descriptionOverride="key:621134376:106251890" value="false"/>
+<stat name="Combat_CanParry" operator="SET" descriptionOverride="key:621134376:106251891" value="false"/>
+<stat name="Combat_CanBlock" operator="SET" descriptionOverride="key:621134376:106251892" value="false"/>
+<stat name="ForwardSource_Entity_Camera_LookAt_OffsetZ" operator="SET" descriptionOverride="-" constant="0.75"/>
+<stat name="ForwardSource_Entity_Camera_LookAt_OffsetY" operator="SET" descriptionOverride="-" constant="0.2"/>
+</propertyModEffect>
+<propertyModEffect id="1879539714" name="Mounted" iconId="1090519170" baseFlags="6316">
+<stat name="ForwardSource_Movement_MountSpeedMultiplier" descriptionOverride="key:621134378:106251889" modifiers="SET:268459053" constant="68.0"/>
+<stat name="Combat_CanEvade" operator="SET" descriptionOverride="key:621134378:106251890" value="false"/>
+<stat name="Combat_CanParry" operator="SET" descriptionOverride="key:621134378:106251891" value="false"/>
+<stat name="Combat_CanBlock" operator="SET" descriptionOverride="key:621134378:106251892" value="false"/>
+<stat name="ForwardSource_Entity_Camera_LookAt_OffsetZ" operator="SET" descriptionOverride="-" constant="0.75"/>
+<stat name="ForwardSource_Entity_Camera_LookAt_OffsetY" operator="SET" descriptionOverride="-" constant="0.2"/>
+</propertyModEffect>
+<propertyModEffect id="1879539716" name="Mounted" iconId="1090519170" baseFlags="6316">
+<stat name="ForwardSource_Movement_MountSpeedMultiplier" descriptionOverride="key:621134375:106251889" modifiers="SET:268459053" constant="68.0"/>
+<stat name="Combat_CanEvade" operator="SET" descriptionOverride="key:621134375:106251890" value="false"/>
+<stat name="Combat_CanParry" operator="SET" descriptionOverride="key:621134375:106251891" value="false"/>
+<stat name="Combat_CanBlock" operator="SET" descriptionOverride="key:621134375:106251892" value="false"/>
+<stat name="ForwardSource_Entity_Camera_LookAt_OffsetZ" operator="SET" descriptionOverride="-" constant="0.75"/>
+<stat name="ForwardSource_Entity_Camera_LookAt_OffsetY" operator="SET" descriptionOverride="-" constant="0.2"/>
+</propertyModEffect>
+<propertyModEffect id="1879539717" name="Mounted" iconId="1090519170" baseFlags="6316">
+<stat name="ForwardSource_Movement_MountSpeedMultiplier" descriptionOverride="key:621134382:106251889" modifiers="SET:268459053" constant="62.0"/>
+<stat name="Combat_CanEvade" operator="SET" descriptionOverride="key:621134382:106251890" value="false"/>
+<stat name="Combat_CanParry" operator="SET" descriptionOverride="key:621134382:106251891" value="false"/>
+<stat name="Combat_CanBlock" operator="SET" descriptionOverride="key:621134382:106251892" value="false"/>
+<stat name="ForwardSource_Entity_Camera_LookAt_OffsetZ" operator="SET" descriptionOverride="-" constant="0.75"/>
+<stat name="ForwardSource_Entity_Camera_LookAt_OffsetY" operator="SET" descriptionOverride="-" constant="0.2"/>
+</propertyModEffect>
+<propertyModEffect id="1879539718" name="Mounted" iconId="1090519170" baseFlags="6316">
+<stat name="ForwardSource_Movement_MountSpeedMultiplier" descriptionOverride="key:621134385:106251889" modifiers="SET:268459053" constant="68.0"/>
+<stat name="Combat_CanEvade" operator="SET" descriptionOverride="key:621134385:106251890" value="false"/>
+<stat name="Combat_CanParry" operator="SET" descriptionOverride="key:621134385:106251891" value="false"/>
+<stat name="Combat_CanBlock" operator="SET" descriptionOverride="key:621134385:106251892" value="false"/>
+<stat name="ForwardSource_Entity_Camera_LookAt_OffsetZ" operator="SET" descriptionOverride="-" constant="0.75"/>
+<stat name="ForwardSource_Entity_Camera_LookAt_OffsetY" operator="SET" descriptionOverride="-" constant="0.2"/>
+</propertyModEffect>
+<propertyModEffect id="1879539719" name="Mounted" iconId="1090519170" baseFlags="6316">
+<stat name="ForwardSource_Movement_MountSpeedMultiplier" descriptionOverride="key:621134379:106251889" modifiers="SET:268459053" constant="68.0"/>
+<stat name="Combat_CanEvade" operator="SET" descriptionOverride="key:621134379:106251890" value="false"/>
+<stat name="Combat_CanParry" operator="SET" descriptionOverride="key:621134379:106251891" value="false"/>
+<stat name="Combat_CanBlock" operator="SET" descriptionOverride="key:621134379:106251892" value="false"/>
+<stat name="ForwardSource_Entity_Camera_LookAt_OffsetZ" operator="SET" descriptionOverride="-" constant="0.75"/>
+<stat name="ForwardSource_Entity_Camera_LookAt_OffsetY" operator="SET" descriptionOverride="-" constant="0.2"/>
+</propertyModEffect>
+<effect id="1879539725" name="Promised Allies Milestone Style" appliedDescription="key:621134391:54354734" baseFlags="4124"/>
+<effect id="1879539751" name="Bow of Courtly Splendour" appliedDescription="key:621134429:54354734" baseFlags="4124"/>
+<effect id="1879539752" name="Curtsy of Courtly Splendour" appliedDescription="key:621134426:54354734" baseFlags="4124"/>
 </effects>
