@@ -6965,8 +6965,8 @@
 <stat name="ForwardSource_Movement_SpeedMultiplier" operator="MULTIPLY" descriptionOverride="-" constant="1.0"/>
 </propertyModEffect>
 <vitalOverTimeEffect id="1879117737" name="Safeguard Heal over Time" iconId="1091471259" duration="3.0" pulseCount="3" pulseCountMods="268444839,268457667" baseFlags="4540" stat="Health_MaxLevel">
-<initialChange progressionID="1879368264" modifiers="268444920,268457675,268445076,268448151,268463743,268462699" vpsMultiplier="9.88"/>
-<overTimeChange progressionID="1879368264" modifiers="268444920,268462738,268457675,268448151,268445076,268463743" vpsMultiplier="3.64"/>
+<initialChange progressionID="1879368264" modifiers="268441250,268457675,268445076,268448151,268463743,268462699" vpsMultiplier="9.88"/>
+<overTimeChange progressionID="1879368264" modifiers="268441250,268462738,268457675,268448151,268445076,268463743" vpsMultiplier="3.64"/>
 </vitalOverTimeEffect>
 <dispelEffect id="1879117752" name="Removes Hint" baseFlags="4124">
 <effect id="1879117730" name="Impending Attack!"/>
@@ -7790,8 +7790,8 @@
 <onExpire id="1879134520" name="Induce Rooted"/>
 </countdownEffect>
 <vitalOverTimeEffect id="1879134766" name="Restoration Heal over Time" iconId="1091471247" duration="3.0" pulseCount="3" pulseCountMods="268444839,268457667" baseFlags="4540" stat="Health_MaxLevel">
-<initialChange progressionID="1879368264" modifiers="268444920,268457675,268445076,268448151,268463744,268462699" vpsMultiplier="14.82"/>
-<overTimeChange progressionID="1879368264" modifiers="268444920,268462738,268457675,268448151,268445076,268463744" vpsMultiplier="7.02"/>
+<initialChange progressionID="1879368264" modifiers="268441250,268457675,268445076,268448151,268463744,268462699" vpsMultiplier="14.82"/>
+<overTimeChange progressionID="1879368264" modifiers="268441250,268462738,268457675,268448151,268445076,268463744" vpsMultiplier="7.02"/>
 </vitalOverTimeEffect>
 <applyOverTimeEffect id="1879134767" name="Exultation of Battle Morale-tap" iconId="1091719853" duration="4.0" pulseCount="4" pulseCountMods="268456024" baseFlags="4543">
 <initiallyApplied id="1879252578" name="Exultation of Battle Morale-tap"/>
@@ -9008,8 +9008,8 @@
 </hotspot>
 </genesis>
 <vitalOverTimeEffect id="1879143750" name="Conviction" iconId="1091478183" duration="3.0" pulseCount="3" pulseCountMods="268444839,268457667" baseFlags="4540" stat="Health_MaxLevel">
-<initialChange progressionID="1879368264" modifiers="268444920,268445438,268445076,268448151,268463744,268462707" vpsMultiplier="8.164"/>
-<overTimeChange progressionID="1879368264" modifiers="268444920,268462738,268445438,268448151,268445076,268463744" vpsMultiplier="2.6"/>
+<initialChange progressionID="1879368264" modifiers="268441250,268445438,268445076,268448151,268463744,268462707" vpsMultiplier="8.164"/>
+<overTimeChange progressionID="1879368264" modifiers="268441250,268462738,268445438,268448151,268445076,268463744" vpsMultiplier="2.6"/>
 </vitalOverTimeEffect>
 <reactiveVitalEffect id="1879143779" name="Intermittent Cure" description="key:620831460:181298206" appliedDescription="key:620831460:54354734" iconId="1091476098" baseFlags="6284" damageTypes="65407" vitalTypes="1">
 <defender>
@@ -9135,8 +9135,8 @@
 <effect id="1879145939" name="Chief Guard's Uniform" baseFlags="4124"/>
 <effect id="1879145940" name="Lieutenant's Uniform" baseFlags="4124"/>
 <vitalOverTimeEffect id="1879146034" name="Persevere Heal over Time" iconId="1092810674" duration="3.0" pulseCount="3" pulseCountMods="268444839,268457667" baseFlags="4540" stat="Health_MaxLevel">
-<initialChange progressionID="1879368264" modifiers="268444920,268457675,268445076,268448151,268463742,268462699" vpsMultiplier="6.24"/>
-<overTimeChange progressionID="1879368264" modifiers="268444920,268462738,268457675,268448151,268445076,268463742" vpsMultiplier="2.782"/>
+<initialChange progressionID="1879368264" modifiers="268441250,268457675,268445076,268448151,268463742,268462699" vpsMultiplier="6.24"/>
+<overTimeChange progressionID="1879368264" modifiers="268441250,268462738,268457675,268448151,268445076,268463742" vpsMultiplier="2.782"/>
 </vitalOverTimeEffect>
 <effect id="1879146085" name="Tentacle Lash" appliedDescription="key:620833250:54354734" baseFlags="4127"/>
 <vitalOverTimeEffect id="1879146110" name="Boiling Tar Pit" appliedDescription="key:620833274:54354734" iconId="1091510157" duration="2.0" baseFlags="6587" stat="Health_MaxLevel" damageType="16">
@@ -101098,6 +101098,7 @@
 <genesis id="1879538884" name="DNT - Genesis" baseFlags="4124" summonDuration="290.0">
 <summoned id="1879538823" name="Frog[e]"/>
 </genesis>
+<flagEffect id="1879539670" name="DNT Hedgehog" iconId="1090523647" baseFlags="6320"/>
 <propertyModEffect id="1879539693" iconId="1090553792" baseFlags="6332">
 <stat name="CosmeticEntity_CosmeticPet_ForwardSource" operator="SET" descriptionOverride="-" value="1879539694L"/>
 </propertyModEffect>
@@ -101158,4 +101159,7 @@
 <effect id="1879539725" name="Promised Allies Milestone Style" appliedDescription="key:621134391:54354734" baseFlags="4124"/>
 <effect id="1879539751" name="Bow of Courtly Splendour" appliedDescription="key:621134429:54354734" baseFlags="4124"/>
 <effect id="1879539752" name="Curtsy of Courtly Splendour" appliedDescription="key:621134426:54354734" baseFlags="4124"/>
+<propertyModEffect id="1879539854" iconId="1090553792" baseFlags="6332">
+<stat name="CosmeticEntity_CosmeticPet_ForwardSource" operator="SET" descriptionOverride="-" value="1879539853L"/>
+</propertyModEffect>
 </effects>
